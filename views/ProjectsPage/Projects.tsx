@@ -15,7 +15,7 @@ export default function Projects() {
 
             <section className="section container">
                 <div className="project-grid">
-                    {projects.map((p, i) => (
+                    {projects.map((p) => (
                         <ProjectCard key={p.slug} project={p} />
                     ))}
                 </div>

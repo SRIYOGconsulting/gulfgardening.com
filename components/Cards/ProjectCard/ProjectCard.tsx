@@ -1,16 +1,17 @@
 "use client";
 
 import type { Project } from "../../../types/projectsInterface";
-import type { SyntheticEvent } from "react";
+import { useState } from "react";
 import "./ProjectCard.css";
 import Image from "next/image";
 
 export default function ProjectCard({ project }: { project: Project }) {
     const fallback = "/images/projects/resort.webp";
+    const [imageSrc, setImageSrc] = useState(project.img);
 
-    const handleError = (e: SyntheticEvent<HTMLImageElement>) => {
-        if (!e.currentTarget.src.endsWith(fallback)) {
-            e.currentTarget.src = fallback;
+    const handleError = () => {
+        if (imageSrc !== fallback) {
+            setImageSrc(fallback);
         }
     };
 
@@ -18,7 +19,7 @@ export default function ProjectCard({ project }: { project: Project }) {
         <article className="project-card">
             <div className="project-img">
                 <Image
-                    src={project.img}
+                    src={imageSrc}
                     alt={project.title}
                     width={1200}
                     height={800}
