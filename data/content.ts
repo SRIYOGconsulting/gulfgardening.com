@@ -3,19 +3,14 @@ import { slide, feature, HomeProject, testimonial } from "../types/contentInterf
 
 export const slides: slide[] = [
     {
-        title: "Gardening services in Dubai, United Arab Emirates",
+        title: "Best Gardening services in Dubai",
         text: "One-time cleanups to regular maintenance, tailored to keep your garden fresh and vibrant.",
         image: "/images/home/hero1.webp",
     },
     {
-        title: "Services for Hotels and Resorts",
+        title: "Professional Gardening services in Abu Dhabi",
         text: "Plant care, landscaping and seasonal upkeep that enhance the guest experience.",
         image: "/images/home/hero2.webp",
-    },
-    {
-        title: "Best Gardening services in Dubai",
-        text: "We design, plant and maintain your garden so you can enjoy it every day.",
-        image: "/images/home/hero3.webp",
     },
 ];
 
