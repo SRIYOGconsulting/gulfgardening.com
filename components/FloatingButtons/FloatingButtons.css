@@ -1,11 +1,11 @@
 .floating {
     position: fixed;
     right: 20px;
-    top: 50%;
+    top: 70%;
     transform: translateY(-50%);
     display: flex;
     flex-direction: column;
-    gap: 14px;
+    gap: 30px;
     z-index: 20;
 }
 
