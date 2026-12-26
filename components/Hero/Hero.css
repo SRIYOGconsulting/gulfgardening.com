@@ -1,5 +1,4 @@
 .hero {
-    transition: ease-in-out;
     position: relative;
     isolation: isolate;
     overflow: hidden;
