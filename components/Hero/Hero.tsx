@@ -14,12 +14,23 @@ export default function Hero() {
         );
         return () => clearInterval(id);
     }, []);
-    const s = slides[i];
-    const heroStyle = {
-        backgroundImage: `linear-gradient(rgba(20,48,26,0.6), rgba(20,48,26,0.6)), url(${s.image})`,
-    };
     return (
-        <section className="hero" style={heroStyle}>
+        <section className="hero">
+            <div className="hero-backgrounds" aria-hidden="true">
+                {slides.map((slide, n) => (
+                    <div
+                        key={slide.image}
+                        className={
+                            n === i
+                                ? "hero-background on"
+                                : "hero-background"
+                        }
+                        style={{
+                            backgroundImage: `linear-gradient(rgba(20,48,26,0.6), rgba(20,48,26,0.6)), url("${slide.image}")`,
+                        }}
+                    />
+                ))}
+            </div>
             <div className="container">
                 <div className="hero-copy">
                     {slides.map((slide, n) => (
