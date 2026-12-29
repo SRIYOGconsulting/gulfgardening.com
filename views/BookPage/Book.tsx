@@ -136,9 +136,10 @@ export default function Book() {
                         />
                         {errors.notes && <p className="error">{errors.notes[0]}</p>}
 
-                        <button type="submit" className="btn book-btn">
+                        <button type="submit" className="btn book-btn" disabled>
                             Request booking
                         </button>
+                        <p>Online booking is temporarily unavailable.</p>
                     </form>
                 </div>
             </section>
