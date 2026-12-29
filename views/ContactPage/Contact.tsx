@@ -80,9 +80,9 @@ export default function Contact() {
                         />
                         {errors.message && <p className="error">Expected Message to be greater than or equal to 5 words.</p>}
 
-                        <button className="btn" disabled={status === "loading"}>
-                            {status === "loading" ? "Sending..." : "Send"}
-                        </button>
+                        <button className="btn" disabled>Send</button>
+                        <p>Online messages are temporarily unavailable.</p>
+                        
                         {status === "error" && Object.keys(errors).length === 0 && (
                         <p className="error">Something went wrong. Please try again.</p>
                         )}
