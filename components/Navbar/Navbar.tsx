@@ -47,7 +47,7 @@ export default function Navbar() {
 
                     <div className="nav-actions">
                         <div className="phone-btn">
-                            <a href="https://wa.me/9779802220030">
+                            <a href="https://wa.me/9779852024365">
                                 <Image
                                     src="/svg/Layout-svg/whatsapp.svg"
                                     alt="A phone icon"
