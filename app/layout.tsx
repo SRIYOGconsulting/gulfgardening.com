@@ -1,10 +1,12 @@
 import { Metadata, Viewport } from "next";
+import { GoogleTagManager } from '@next/third-parties/google';
 import Script from "next/script";
 import "./globals.css";
 import Navbar from "@/components/Navbar/Navbar";
 import Footer from "@/components/Footer/Footer";
 import FloatingButtons from "@/components/FloatingButtons/FloatingButtons";
 import PopUp from "@/components/PopUp/PopUp";
+
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://gulfgardening.com"),
@@ -67,15 +69,7 @@ export default function Layout({
     return (
         <html lang="en">
           <body>
-            <Script id="gtm-data-layer" strategy="beforeInteractive">
-              {`window.dataLayer = window.dataLayer || [];
-                function gtag(){window.dataLayer.push(arguments);}
-                gtag('js', new Date());`}
-            </Script>
-            <Script
-              src="https://www.googletagmanager.com/gtm.js?id=GTM-T6RGBPZG"
-              strategy="afterInteractive"
-            />
+            <GoogleTagManager gtmId="GTM-T6RGBPZG" />
             <PopUp />
             <Navbar />
             <main>{children}</main>
