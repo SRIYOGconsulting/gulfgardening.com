@@ -1,5 +1,4 @@
 # dependencies
-# dependencies
 node_modules
 
 # next.js
@@ -12,6 +11,7 @@ build
 dist
 
 # env files
+.env.local
 
 # misc
 .DS_Store
